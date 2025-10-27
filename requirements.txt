@@ -1,0 +1,11 @@
+Django>=4.2
+djangorestframework
+djangorestframework-simplejwt
+qrcode
+reportlab
+Pillow
+python-dotenv
+django-cors-headers
+gunicorn
+whitenoise
+psycopg2-binary
